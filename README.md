@@ -1,4 +1,4 @@
-# 👋 Christopher M. Huffstetler
+# 👋 Chris H.
 
 **Jr Forward Deployed Engineer** | USA | U.S. Army Veteran
 
