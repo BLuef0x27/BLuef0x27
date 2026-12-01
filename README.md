@@ -10,6 +10,10 @@
 
 7 years in cybersecurity, currently building and breaking AI agent systems. I spend most of my time on web/API penetration testing, secure SDLC automation, and making agentic AI deployments less terrifying.
 
+<p align="center">
+  <img src="assets/fighting-fire.gif" width="400" alt="Fighting fire with fire's a treacherous business.">
+</p>
+
 ## What I work on
 
 - Web application and API penetration testing (Burp Suite Pro, OWASP ZAP, Fortify WebInspect)
@@ -40,6 +44,7 @@ Original tools I built, each with tests, CI, and docs:
 ## Field work
 
 - **[ai-pentest-juiceshop](https://github.com/BLuef0x27/ai-pentest-juiceshop)**: autonomous AI pentest of OWASP Juice Shop using a self-hosted multi-agent LLM pentester (ARTEX). 18 confirmed findings across three supervised engagements, with full PoC evidence, plus human-in-the-loop operating lessons: where agent output needs validation, where model tier decides the outcome, and where enforced scope guardrails do the real work.
+- **[artex-detection-kit](https://github.com/BLuef0x27/artex-detection-kit)**: the defensive counterpart. Detections and deception for catching ARTEX-style autonomous AI attack agents across three layers: Sentinel KQL, Splunk SPL and Sigma for SIEM/EDR; Suricata and ModSecurity rules for alg:none JWT and OAuth redirect_uri probes; and Terraform AWS canaries plus context-bomb lures that trap agents harvesting `.env` files and AI coding-session histories. CI validates the Sigma rules, YAML, JSONL and Terraform.
 
 ## Certifications
 
