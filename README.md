@@ -67,7 +67,7 @@ Original tools I built, each with tests, CI, and docs:
 
 - BAS Cybersecurity Management, Pasco-Hernando State College (expected 2028)
 - Pursuing CRTO (Zero Point Security)
-- Open to Application Security roles: Tampa, FL or remote
+- Open to Forward Deployed Engineer roles: remote (Tampa, FL)
 
 ## Off the clock
 
