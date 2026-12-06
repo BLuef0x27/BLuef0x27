@@ -1,6 +1,6 @@
 # 👋 Chris H.
 
-**Jr Forward Deployed Engineer** | USA | U.S. Army Veteran
+**Jr Forward Deployed Engineer/AppSec Engineer** | USA | U.S. Army Veteran
 
 [![Focus](https://img.shields.io/badge/focus-Application_Security-blue)](https://owasp.org)
 [![Offense](https://img.shields.io/badge/offense-pentesting-red)](https://owasp.org/www-project-web-security-testing-guide/)
