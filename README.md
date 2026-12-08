@@ -30,6 +30,8 @@
 
 Original tools I built, each with tests, CI, and docs:
 
+- **[mcp-sentinel](https://github.com/BLuef0x27/mcp-sentinel)** (Python): security scanner and least-privilege policy generator for Model Context Protocol (MCP) servers — red-teams tools for prompt injection, tool poisoning, rug-pull schema drift, and excessive agency; every finding mapped to the OWASP LLM Top 10 and MITRE ATLAS, with a CI severity gate.
+- **[aegis-assistant](https://github.com/BLuef0x27/aegis-assistant)** (Python): a RAG + MCP internal assistant built then red-teamed — authorization enforced outside the LLM, prompt-injection guardrails, signed per-user capability tokens at the MCP boundary, human-approval gates, and audit logging; the "model proposes, app authorizes" invariant is proven against a live model with committed transcripts and passing tests.
 - **[secrets-scanner](https://github.com/BLuef0x27/secrets-scanner)** (Go): hardcoded secret detection across code and git history, provider patterns plus entropy heuristics, SARIF output wired for GitHub Code Scanning, ships as a GitHub Action.
 - **[sbom-tool](https://github.com/BLuef0x27/sbom-tool)** (Go): CycloneDX 1.5 / SPDX 2.3 SBOM generation from Go, Python, and Node manifests with OSV.dev vulnerability matching.
 - **[prompt-injection-firewall](https://github.com/BLuef0x27/prompt-injection-firewall)** (Python): OWASP LLM01:2025 mitigation layer: Unicode canonicalization, nonce fencing, 11 detection rules, and a secret egress guard with policy-driven actions.
