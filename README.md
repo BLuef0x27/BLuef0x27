@@ -71,6 +71,7 @@ Four threat/CVE detection kits — each shipping detections in **Sentinel KQL, S
 
 - Senior Staff, Pros vs Joes CTF (BSides Las Vegas, NYC, Delaware)
 - Speaker, HackSpaceCon: vehicle Bluetooth data privacy
+- Speaker, BSides Puerto Rico 2019: Automotive Diving for PII with Bluetooth
 - DEF CON community volunteer, BSides Tampa volunteer
 - InfraGard member, CISA/DHS I&A briefing participant
 
