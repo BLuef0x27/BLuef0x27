@@ -54,7 +54,7 @@ Four threat/CVE detection kits — each shipping detections in **Sentinel KQL, S
 
 ## Field work
 
-- **[ai-pentest-juiceshop](https://github.com/BLuef0x27/ai-pentest-juiceshop)**: autonomous AI pentest of OWASP Juice Shop using a self-hosted multi-agent LLM pentester (ARTEX). 16 confirmed findings across three supervised engagements, with full PoC evidence, plus human-in-the-loop operating lessons: where agent output needs validation, where model tier decides the outcome, and where enforced scope guardrails do the real work.
+- **[ai-pentest-juiceshop](https://github.com/BLuef0x27/ai-pentest-juiceshop)**: autonomous AI pentest of OWASP Juice Shop using a self-hosted multi-agent LLM pentester (ARTEX). 18 confirmed findings across three supervised engagements, with full PoC evidence, plus human-in-the-loop operating lessons: where agent output needs validation, where model tier decides the outcome, and where enforced scope guardrails do the real work.
 - **[ad-lab](https://github.com/BLuef0x27/ad-lab)**: a deliberately-vulnerable Active Directory lab as code — DC + member server (MSSQL) + Windows workstation + domain-joined Linux, seeded with the classic attack paths (kerberoasting, AS-REP, DCSync, unconstrained delegation, GenericAll). I built it to test autonomous agents against AD, then mined a live ARTEX run of it into first-hand detections (see **artex-detection-kit** above).
 
 ## Certifications
