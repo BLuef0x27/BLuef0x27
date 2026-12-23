@@ -74,7 +74,7 @@ Four threat/CVE detection kits — each shipping detections in **Sentinel KQL, S
 - Speaker, BSides Puerto Rico 2019: Automotive Diving for PII with Bluetooth
 - 📣 Talk abstracts & details: [BLuef0x27/talks](https://github.com/BLuef0x27/talks)
 - DEF CON community volunteer; BSides Tampa and HackMiami volunteer
-- InfraGard member, CISA/DHS I&A briefing participant
+- InfraGard member, CISA/DHS I&A member
 
 ## Currently
 
