@@ -70,7 +70,7 @@ Four threat/CVE detection kits — each shipping detections in **Sentinel KQL, S
 ## Community
 
 - Senior Staff, Pros vs Joes CTF (BSides Las Vegas, NYC, Delaware)
-- Speaker, HackSpaceCon: vehicle Bluetooth data privacy
+- Speaker, HackSpaceCon 2023 — Privacy at Risk: The Dangers of PII/PHI in Rental/Lease Cars Left Behind
 - Speaker, BSides Puerto Rico 2019: Automotive Diving for PII with Bluetooth
 - DEF CON community volunteer, BSides Tampa volunteer
 - InfraGard member, CISA/DHS I&A briefing participant
