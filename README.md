@@ -22,8 +22,9 @@
 - Cloud and container security: AWS, Azure DevOps, Wiz, Prisma Cloud (CSPM, container scanning)
 - Python tooling for vulnerability triage and reporting automation
 
-## Featured project
+## Featured
 
+- **[muskateer.app](https://muskateer.app)** — a shipped, privacy-first suite of 180+ **in-browser** tools (Rust→WASM + TypeScript) that run 100% client-side on a Cloudflare Worker: nothing you paste ever leaves your device. *Live demo; source private, walkthrough on request.*
 - **[purple-swarm-lab](https://github.com/BLuef0x27/purple-swarm-lab)**: two AI agent swarms, red and blue, fighting in a fully local, air-gapped Docker arena. Ollama models, separate Qdrant vector stores (no cross-team leakage), Splunk telemetry, and MITRE ATT&CK coverage scoring. Built for $0. Ships a working blue-agent spike with anti-reward-hacking controls and a reproducible **defenses-on vs defenses-off report**: on the same round, blue-off misses the attack entirely while blue-on detects the fused campaign ~8s before the objective.
 
 ## Recent builds — agentic AI security, shipped and measured (Dec 2026)
