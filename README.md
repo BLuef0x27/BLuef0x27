@@ -36,6 +36,25 @@ A focused push to show agentic systems **built, measured, and governed end to en
 - **AI-SOC reference architecture** in [vantage-soc](https://github.com/BLuef0x27/vantage-soc): agentic LLM triage over a forensic Elastic (SOF-ELK) evidence lake, with two governed FastAPI brokers — scoped/redacted/audited evidence access and signed, two-person action approval — documented in **OpenAPI 3.1**.
 - **Prompt-injection benchmark** in [prompt-injection-firewall](https://github.com/BLuef0x27/prompt-injection-firewall): a labelled corpus scored under both policies and mapped to **MITRE ATLAS** — 13/14 attacks detected, 0 benign blocked, and the one miss surfaced as an honest coverage finding.
 
+## How an AI agent works (the 2-minute version)
+
+Half of forward-deployed work is explaining these systems to the people who rely on them. Everyone knows how a library works, so a library can stand in for almost every part of a modern AI agent. Full explainer, with engineer↔customer translation tables, in **[ai-as-a-library](https://github.com/BLuef0x27/ai-as-a-library)**; the short version:
+
+| The AI part | In the library |
+|---|---|
+| **AI agent** | the **researcher** who walks in with a mission, plans the lookups, checks their own work, and acts |
+| **LLM / model** | the researcher's **brain** that reads, reasons, and writes |
+| **Context window** | the **reading desk** that only holds so many open pages at once |
+| **System prompt / guardrails** | the **assignment brief** in their pocket: role, rules, what's off-limits |
+| **Memory** | the **notebook** of short-term notes and saved preferences |
+| **MCP** | the **reference desk**: one standard way to ask for anything |
+| **RAG** | the **card catalog** that finds the exact pages matching a topic |
+| **Tools / APIs** | the **back rooms**: a calculator, a database, a terminal to run code |
+
+**The loop:** brief → notebook → plan → reference desk → catalog & back rooms → reading desk → check (repeat if needed) → act → notebook.
+
+A **chatbot** answers and waits. An **agent** plans its own route, checks its own work, and takes action, within the rules in its pocket. That one difference is the whole job.
+
 ## Security tooling
 
 Original tools I built, each with tests, CI, and docs:
