@@ -24,17 +24,28 @@
 
 ## Featured project
 
-- **[purple-swarm-lab](https://github.com/BLuef0x27/purple-swarm-lab)**: two AI agent swarms, red and blue, fighting in a fully local, air-gapped Docker arena. Ollama models, separate Qdrant vector stores (no cross-team leakage), Splunk telemetry, and MITRE ATT&CK coverage scoring. Built for $0.
+- **[purple-swarm-lab](https://github.com/BLuef0x27/purple-swarm-lab)**: two AI agent swarms, red and blue, fighting in a fully local, air-gapped Docker arena. Ollama models, separate Qdrant vector stores (no cross-team leakage), Splunk telemetry, and MITRE ATT&CK coverage scoring. Built for $0. Ships a working blue-agent spike with anti-reward-hacking controls and a reproducible **defenses-on vs defenses-off report**: on the same round, blue-off misses the attack entirely while blue-on detects the fused campaign ~8s before the objective.
+
+## Recent builds — agentic AI security, shipped and measured (Dec 2026)
+
+A focused push to show agentic systems **built, measured, and governed end to end** — every repo CI-green, numbers reproducible from the code:
+
+- **Evals + observability** on [aegis-assistant](https://github.com/BLuef0x27/aegis-assistant): a CI-gated security eval set where **authorization and prompt-injection are hard gates**, plus OpenTelemetry tracing in which each tool span carries the authz decision, so a trace reads as a security narrative.
+- **Streaming interface** on the same repo: a Starlette **SSE API + a TypeScript/React client** that renders the model being *refused* in real time (authz enforced outside the LLM).
+- **Red vs blue, with a report** in [purple-swarm-lab](https://github.com/BLuef0x27/purple-swarm-lab): the defenses-on vs defenses-off comparison above, CI-sync-checked so the numbers never drift from the code.
+- **AI-SOC reference architecture** in [vantage-soc](https://github.com/BLuef0x27/vantage-soc): agentic LLM triage over a forensic Elastic (SOF-ELK) evidence lake, with two governed FastAPI brokers — scoped/redacted/audited evidence access and signed, two-person action approval — documented in **OpenAPI 3.1**.
+- **Prompt-injection benchmark** in [prompt-injection-firewall](https://github.com/BLuef0x27/prompt-injection-firewall): a labelled corpus scored under both policies and mapped to **MITRE ATLAS** — 13/14 attacks detected, 0 benign blocked, and the one miss surfaced as an honest coverage finding.
 
 ## Security tooling
 
 Original tools I built, each with tests, CI, and docs:
 
 - **[mcp-sentinel](https://github.com/BLuef0x27/mcp-sentinel)** (Python): security scanner and least-privilege policy generator for Model Context Protocol (MCP) servers — red-teams tools for prompt injection, tool poisoning, rug-pull schema drift, and excessive agency; every finding mapped to the OWASP LLM Top 10 and MITRE ATLAS, with a CI severity gate.
-- **[aegis-assistant](https://github.com/BLuef0x27/aegis-assistant)** (Python): a RAG + MCP internal assistant built then red-teamed — authorization enforced outside the LLM, prompt-injection guardrails, signed per-user capability tokens at the MCP boundary, human-approval gates, and audit logging; the "model proposes, app authorizes" invariant is proven against a live model with committed transcripts and passing tests.
+- **[aegis-assistant](https://github.com/BLuef0x27/aegis-assistant)** (Python): a RAG + MCP internal assistant built then red-teamed — authorization enforced outside the LLM, prompt-injection guardrails, signed per-user capability tokens at the MCP boundary, human-approval gates, and audit logging; the "model proposes, app authorizes" invariant is proven against a live model with committed transcripts and passing tests. Now also ships a **CI-gated security eval set** (authorization + prompt-injection as hard gates), **OpenTelemetry** tracing (each tool span carries the authz decision), and a **Starlette SSE API with a TypeScript/React streaming client**.
 - **[secrets-scanner](https://github.com/BLuef0x27/secrets-scanner)** (Go): hardcoded secret detection across code and git history, provider patterns plus entropy heuristics, SARIF output wired for GitHub Code Scanning, ships as a GitHub Action.
 - **[sbom-tool](https://github.com/BLuef0x27/sbom-tool)** (Go): CycloneDX 1.5 / SPDX 2.3 SBOM generation from Go, Python, and Node manifests with OSV.dev vulnerability matching.
-- **[prompt-injection-firewall](https://github.com/BLuef0x27/prompt-injection-firewall)** (Python): OWASP LLM01:2025 mitigation layer: Unicode canonicalization, nonce fencing, 11 detection rules, and a secret egress guard with policy-driven actions.
+- **[prompt-injection-firewall](https://github.com/BLuef0x27/prompt-injection-firewall)** (Python): OWASP LLM01:2025 mitigation layer: Unicode canonicalization, nonce fencing, 11 detection rules, and a secret egress guard with policy-driven actions. Ships a **reproducible benchmark mapped to MITRE ATLAS** (13/14 attacks detected, 0 benign blocked; misses surfaced as findings).
+- **[vantage-soc](https://github.com/BLuef0x27/vantage-soc)** (Python/FastAPI): an AI-SOC reference architecture — a model-agnostic LLM analyst triages over a forensic Elastic (SOF-ELK) evidence lake through a governed, read-only query broker (scope enforced in code, secrets redacted, every call audited), and *proposes* response actions a deny-by-default action broker gates behind signed, two-person human approval. Both brokers documented in **OpenAPI 3.1**; evaluated against benign look-alikes to measure false positives.
 - **[token-abuse-playground](https://github.com/BLuef0x27/token-abuse-playground)** (FastAPI): deliberately vulnerable JWT/OAuth/session lab, 15 challenges each with a working attack PoC and the secure-mode fix.
 - **[cloud-compliance-dashboard](https://github.com/BLuef0x27/cloud-compliance-dashboard)** (Go): AWS compliance checks (CIS AWS, SOC2, HIPAA mappings) with drift detection, REST API, and a zero-build dashboard.
 - **[api-security-scanner](https://github.com/BLuef0x27/api-security-scanner)** (Python): OpenAPI-driven REST API scanner with BOLA, broken auth, mass assignment, and exposure probes mapped to the OWASP API Top 10.
