@@ -37,24 +37,39 @@ A focused push to show agentic systems **built, measured, and governed end to en
 - **AI-SOC reference architecture** in [vantage-soc](https://github.com/BLuef0x27/vantage-soc): agentic LLM triage over a forensic Elastic (SOF-ELK) evidence lake, with two governed FastAPI brokers — scoped/redacted/audited evidence access and signed, two-person action approval — documented in **OpenAPI 3.1**.
 - **Prompt-injection benchmark** in [prompt-injection-firewall](https://github.com/BLuef0x27/prompt-injection-firewall): a labelled corpus scored under both policies and mapped to **MITRE ATLAS** — 13/14 attacks detected, 0 benign blocked, and the one miss surfaced as an honest coverage finding.
 
-## How an AI agent works (the 2-minute version)
+## How an AI agent works: a patron and a librarian
 
-Half of forward-deployed work is explaining these systems to the people who rely on them. Everyone knows how a library works, so a library can stand in for almost every part of a modern AI agent. Full explainer, with engineer↔customer translation tables, in **[ai-as-a-library](https://github.com/BLuef0x27/ai-as-a-library)**; the short version:
+Half of forward-deployed work is explaining these systems to the people who rely on them. Here's the whole concept as one scene — a patron asking a librarian for a book is, beat for beat, how an AI agent works. (Full version, with engineer↔customer translation tables, in **[ai-as-a-library](https://github.com/BLuef0x27/ai-as-a-library)**.)
 
-| The AI part | In the library |
-|---|---|
-| **AI agent** | the **researcher** who walks in with a mission, plans the lookups, checks their own work, and acts |
-| **LLM / model** | the researcher's **brain** that reads, reasons, and writes |
-| **Context window** | the **reading desk** that only holds so many open pages at once |
-| **System prompt / guardrails** | the **assignment brief** in their pocket: role, rules, what's off-limits |
-| **Memory** | the **notebook** of short-term notes and saved preferences |
-| **MCP** | the **reference desk**: one standard way to ask for anything |
-| **RAG** | the **card catalog** that finds the exact pages matching a topic |
-| **Tools / APIs** | the **back rooms**: a calculator, a database, a terminal to run code |
+> **Patron:** "I'm looking for a book… something about how memory works?"
+>
+> *The prompt — vague, like most real requests.*
 
-**The loop:** brief → notebook → plan → reference desk → catalog & back rooms → reading desk → check (repeat if needed) → act → notebook.
+> **Librarian:** "Human memory, or computer memory? For study, or casual reading?"
+>
+> *Orienting: it reasons about what you actually mean instead of guessing. Knowing how a librarian should behave is its **system prompt**.*
 
-A **chatbot** answers and waits. An **agent** plans its own route, checks its own work, and takes action, within the rules in its pocket. That one difference is the whole job.
+> **Librarian:** *"Last time you enjoyed the Oliver Sacks — want something in that vein?"*
+>
+> ***Memory:*** *it recalls your past visits so you don't start from zero.*
+
+> **Librarian:** *(searches the catalog terminal, fills a request slip for the closed stacks, walks back with two books)*
+>
+> *The catalog is **RAG** (search by meaning, not title); the standard request slip that works for any back room is **MCP**; walking into the stacks to pull the real book is a **tool call**.*
+
+> **Patron:** "Actually — I want the one with the London taxi-driver study."
+> **Librarian:** *(back to the shelf)* "That's this one."
+>
+> *The **loop**: wrong first try → feedback → re-plan → retry. This back-and-forth is the whole difference between an agent and a vending machine.*
+
+> **Patron:** "Can I take it home?"
+> **Librarian:** "This copy, yes — on your card. The first edition in the glass case is reference-only; it stays."
+>
+> ***Action + authorization:*** *checking out needs your card (permission); the rare book is off-limits (a guardrail). The librarian proposes; your card authorizes.*
+
+**The cast** (same as ai-as-a-library, told from the patron's side): the **librarian** is the **agent**; their reasoning is the **LLM**; the desk that holds only so many open books is the **context window**; the memory of your past visits is **memory**; the catalog terminal is **RAG**; the standard request slip is **MCP**; the stacks are **tools**; your **library card** and the reference-only shelf are **authorization and guardrails**.
+
+A card catalog with no librarian is a **chatbot** — you do all the walking. The librarian who asks what you mean, searches, fetches, corrects course, and checks it out *within the rules* is an **agent**. That one difference is the whole job.
 
 ## Security tooling
 
