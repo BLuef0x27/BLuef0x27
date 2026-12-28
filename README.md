@@ -39,17 +39,17 @@ A focused push to show agentic systems **built, measured, and governed end to en
 
 ## How an AI agent works: a patron and a librarian
 
-Half of forward-deployed work is explaining these systems to the people who rely on them. Here's the whole concept as one scene — a patron asking a librarian for a book is, beat for beat, how an AI agent works. (Full version, with engineer↔customer translation tables, in **[ai-as-a-library](https://github.com/BLuef0x27/ai-as-a-library)**.)
+Half of forward-deployed work is explaining these systems to the people who rely on them. Here's the whole concept as one scene. A patron asking a librarian for a book is, beat for beat, how an AI agent works. (Full version, with engineer↔customer translation tables, in **[ai-as-a-library](https://github.com/BLuef0x27/ai-as-a-library)**.)
 
 > **Patron:** "I'm looking for a book… something about how memory works?"
 >
-> *The prompt — vague, like most real requests.*
+> *The prompt: vague, like most real requests.*
 
 > **Librarian:** "Human memory, or computer memory? For study, or casual reading?"
 >
 > *Orienting: it reasons about what you actually mean instead of guessing. Knowing how a librarian should behave is its **system prompt**.*
 
-> **Librarian:** *"Last time you enjoyed the Oliver Sacks — want something in that vein?"*
+> **Librarian:** *"Last time you enjoyed the Oliver Sacks, want something in that vein?"*
 >
 > ***Memory:*** *it recalls your past visits so you don't start from zero.*
 
@@ -57,19 +57,19 @@ Half of forward-deployed work is explaining these systems to the people who rely
 >
 > *The catalog is **RAG** (search by meaning, not title); the standard request slip that works for any back room is **MCP**; walking into the stacks to pull the real book is a **tool call**.*
 
-> **Patron:** "Actually — I want the one with the London taxi-driver study."
+> **Patron:** "Actually, I want the one with the London taxi-driver study."
 > **Librarian:** *(back to the shelf)* "That's this one."
 >
 > *The **loop**: wrong first try → feedback → re-plan → retry. This back-and-forth is the whole difference between an agent and a vending machine.*
 
 > **Patron:** "Can I take it home?"
-> **Librarian:** "This copy, yes — on your card. The first edition in the glass case is reference-only; it stays."
+> **Librarian:** "This copy, yes, on your card. The first edition in the glass case is reference-only; it stays."
 >
 > ***Action + authorization:*** *checking out needs your card (permission); the rare book is off-limits (a guardrail). The librarian proposes; your card authorizes.*
 
 **The cast** (same as ai-as-a-library, told from the patron's side): the **librarian** is the **agent**; their reasoning is the **LLM**; the desk that holds only so many open books is the **context window**; the memory of your past visits is **memory**; the catalog terminal is **RAG**; the standard request slip is **MCP**; the stacks are **tools**; your **library card** and the reference-only shelf are **authorization and guardrails**.
 
-A card catalog with no librarian is a **chatbot** — you do all the walking. The librarian who asks what you mean, searches, fetches, corrects course, and checks it out *within the rules* is an **agent**. That one difference is the whole job.
+A card catalog with no librarian is a **chatbot**: you do all the walking. The librarian who asks what you mean, searches, fetches, corrects course, and checks it out *within the rules* is an **agent**. That one difference is the whole job.
 
 ## Security tooling
 
